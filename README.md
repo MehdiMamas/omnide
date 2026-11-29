@@ -1,6 +1,7 @@
 # Omnide
 
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/MehdiMamas/omnide/badge)](https://scorecard.dev/viewer/?uri=github.com/MehdiMamas/omnide)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17261/badge)](https://www.bestpractices.dev/projects/17261)
 
 **One editor. Any AI you already pay for. Or none at all. Free forever.**
 
