@@ -17,6 +17,7 @@ Thanks for helping. A few rules keep the project healthy.
 ## Pull requests
 - One topic per PR, linked to its issue (`Closes #123`).
 - CI must pass. Describe how you tested it.
+- New functionality must come with automated tests in the test suite.
 - By contributing you agree your work is released under the [MIT license](LICENSE).
 
 ## Code of conduct
